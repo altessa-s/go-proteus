@@ -58,7 +58,6 @@ cmd/proteus/proteus
 !/testdata/keys/*.pem
 
 # Working notes: kept on the local disk only, never committed.
-/BUGS.md
 /TODO.md
 /PLAN*.md
 /HANDOFF*.md
