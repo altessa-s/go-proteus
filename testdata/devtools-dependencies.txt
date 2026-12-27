@@ -96,7 +96,7 @@ github.com/godoc-lint/godoc-lint
 github.com/gofrs/flock
 github.com/golang/protobuf
 github.com/golangci/asciicheck
-github.com/golangci/canonicalheader
+github.com/lasiar/canonicalheader
 github.com/golangci/dupl
 github.com/golangci/go-printf-func-name
 github.com/golangci/gofmt

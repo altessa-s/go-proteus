@@ -14,9 +14,6 @@ useDefault = true
 [allowlist]
 description = "Verified synthetic fixtures and documentation placeholders"
 paths = [
-    # Local tooling directory (ignored by .gitignore, holds local worktrees):
-    # never committed, may contain documentation examples.
-    '''\.claude/.*''',
     # Synthetic signing key used by the signing fuzz test.
     '''^signing/signing_fuzz_test\.go$''',
     # Synthetic signing keys generated for tests.
