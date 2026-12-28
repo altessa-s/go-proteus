@@ -40,6 +40,7 @@ github.com/alfatraining/structtag
 github.com/alingse/asasalint
 github.com/alingse/nilnesserr
 github.com/anthropics/anthropic-sdk-go
+github.com/anthropics/anthropic-sdk-go/v2
 github.com/ashanbrown/forbidigo/v2
 github.com/ashanbrown/makezero/v2
 github.com/bahlo/generic-list-go
@@ -163,6 +164,7 @@ github.com/nishanths/exhaustive
 github.com/nishanths/predeclared
 github.com/nunnatsa/ginkgolinter
 github.com/openai/openai-go/v3
+github.com/openai/openai-go/v4
 github.com/pb33f/go-yaml
 github.com/pb33f/ordered-map/v2
 github.com/pelletier/go-toml
@@ -234,6 +236,7 @@ go.opentelemetry.io/otel/trace
 go.uber.org/multierr
 go.uber.org/zap
 go.yaml.in/yaml/v3
+go.yaml.in/yaml/v4
 golang.org/x/crypto
 golang.org/x/exp/typeparams
 golang.org/x/mod
